@@ -24,6 +24,8 @@ run tests, including the robot simulation.
 The repo is set up for the season. We'll bring over chassis bot `dev` after
 **Drive Forward** and **Circle** pass on the physical chassis bot.
 
+Find the documentation TODOs in the [BIOCORE GitHub Project](https://github.com/orgs/Team8727/projects/9/views/1).
+
 ## Season resources
 
 - [FIRST BIOCORE game and season information](https://www.firstinspires.org/programs/frc/game-and-season)
