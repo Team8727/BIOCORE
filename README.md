@@ -1,6 +1,6 @@
 # BIOCORE
 
-<a href="https://www.glitch8727.com/"><img src="assets/glitch-2-0-ghost.png" alt="Glitch 2.0 team ghost" width="88"></a>
+<a href="https://www.glitch8727.com/"><img src="assets/glitch-2-0-ghost.png" alt="" width="88"> <img src="assets/glitch-2-0-wordmark.png" alt="Glitch 2.0" width="333"></a>
 
 ![FIRST CANOPY FRC BIOCORE wallpaper](https://www.firstinspires.org/hs-fs/hubfs/web/brand/season/2027/downloads/first-canopy-frc-biocore-wallpaper-v1.png?width=630)
 
