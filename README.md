@@ -1,4 +1,4 @@
-# BIOCORE
+# BIOCORE (dev)
 
 <a href="https://www.glitch8727.com/"><img src="assets/glitch-2-0-ghost.png" alt="" width="88"> <img src="assets/glitch-2-0-wordmark.png" alt="Glitch 2.0" width="333"></a>
 
